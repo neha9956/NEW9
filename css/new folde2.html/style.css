@@ -1,0 +1,31 @@
+/* h1{
+    color: red;
+}
+
+p{
+    color:blueviolet;
+}
+button{
+    color: white;
+    background-color: brown;
+    cursor: pointer;
+    padding: 2px solid black;
+}
+body{
+    background-color:rgb(200,190,0) ; 
+     background-color: #00ff00;
+    background-color:#ffff00; 
+} */
+*{
+    color: blue;
+
+}
+/* h1{
+    color: red;
+} */
+#headingtwo{
+    color: green;
+}
+.myclass{
+    color:blueviolet;
+}

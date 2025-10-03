@@ -1,0 +1,17 @@
+#box{
+    background-color: aqua;
+    color:rgb(134, 79, 79);
+}
+/* .heading{
+     color: red;
+} */
+h1, h2, h3{
+    color: red;
+
+
+}
+button{
+    background-color: green;
+    
+    
+}

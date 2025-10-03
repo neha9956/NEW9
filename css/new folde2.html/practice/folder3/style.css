@@ -1,0 +1,40 @@
+p{
+    text-align: center;
+}
+/* h1{
+    text-align:   center ;
+    text-decoration: blue underline;
+    text-decoration: overline; 
+    text-decoration: line-through; 
+} */
+a{
+    text-decoration: none; 
+} 
+#h1{
+    font-weight: bold;
+}
+/* #h2{
+    font-weight: 250;  
+}
+#h3{
+    font-weight: 570;
+}
+#h4{
+    font-weight: 950;
+} */
+/* #one{
+    font-family: arial ;
+}
+#two{
+    font-family:'Segoe UI';
+} */
+#one{
+    font-size: 29px;
+
+}
+#three{
+    font-size: 45px;
+    line-height: normal;
+    text-transform: capitalize;
+}
+

@@ -1,0 +1,122 @@
+/* css reset */
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/* css varible */
+.root{
+    --navbar-height: 89px;
+}
+/* navgation bar
+#navbar{
+    display: flex;
+    position: relative;
+    align-items: center;
+}
+#logo{
+    margin: 1px 2px;
+}
+#logo img{
+    height: 2px;
+    margin: 1px 2px;
+} */
+
+#navbar ul{
+    display:flex;
+    font-family: 'Courier New', Courier, monospace;
+}
+#navbar ul li{
+    color: black;
+    list-style: none;
+    font-size: 2.3rem;
+}
+#navbar ul li a{
+    /* text ke color ko white krte hai */
+    color: white;
+    display: block;
+    padding: 3px 22px;
+   border-radius: 20px;
+   text-decoration: none;
+}
+#navbar::before{
+    content:"";
+    background-color: black;
+    position: absolute;
+    height: 100% ;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.4;
+    top: 0px;
+    left: 0px;   
+}
+#navbar ul li a:hover{
+    color: black;
+    background-color:white;  
+}
+/* home section */
+ #home{
+    display: flex;
+     flex-direction: column;
+     padding: 6px 450px;
+     justify-content: center;
+    align-items: center;
+    height: 2100px;  
+} 
+ #home::before{
+    content: "";
+    background: url('../computet.jpg') no-repeat center center/cover;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 1.89;
+    top: 3px;
+    left: 3px;  
+}
+ /* utility classes */
+ .h.primary{ 
+    font-size: 5.8em ;
+    padding: 12px; 
+} 
+ .home h1{
+    color:white;
+    text-align: center; 
+    font-size: 5.8rem;
+    font-family:  'Arial Narrow Bold', sans-serif;  
+} 
+.home p{
+    color:black;
+    text-align: center;
+    font-size: 5.5rem;
+}
+.btn{
+    padding:6px 20px;
+    border: 2px solid green;
+    color:red;
+    margin:20px;
+    font-size: 2.5rem;
+    border-radius: 19px;
+    cursor: pointer;
+    background-color: brown;
+} 
+
+
+/* .home{
+    display: flex;
+     flex-direction: column;
+     padding: 6px 450px;
+     justify-content: center;
+    align-items: center;
+    height: 2100px;  
+} 
+.home::before{
+    content: "";
+    background: url('../computet.jpg') no-repeat center center/cover;
+     position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 1.89;
+    top: 3px;
+    left: 3px;   
+} */
